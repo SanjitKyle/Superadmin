@@ -23,7 +23,6 @@ export default defineConfig({
       'react-router-dom',
       '@tanstack/react-table',
       '@tanstack/react-query',
-      'recharts',
       'lucide-react',
       'sonner',
     ],
